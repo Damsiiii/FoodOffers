@@ -100,6 +100,16 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/grand-dipper-flex-special-offer"
   },
   {
+    "id": "pizzahut-b319",
+    "title": "Offer 1 - Sunday Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/07bb2fd8-2efd-4a34-a4ca-30b4180d24c5.jpg",
+    "deal_type": "Sunday Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/sunday-specials-bogo"
+  },
+  {
     "id": "pizzahut-b036",
     "title": "Offer 1 - Weekend Vibes",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -108,6 +118,16 @@
     "deal_type": "Weekend Vibes",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/weekend-vibes1-buy-2-large-pan1-get-2000-off"
+  },
+  {
+    "id": "pizzahut-b320",
+    "title": "Offer 2 - Sunday Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/e5b64a48-5d53-4521-bb7c-f015409385d7.jpg",
+    "deal_type": "Sunday Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/sunday-specials-bogo-gd--web"
   },
   {
     "id": "pizzahut-b039",
