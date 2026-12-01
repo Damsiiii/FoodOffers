@@ -2,7 +2,7 @@
   "total_vendors": 14,
   "live_vendors": 14,
   "fallback_vendors": 0,
-  "total_offers": 54,
+  "total_offers": 51,
   "vendors": [
     {
       "vendor_id": "kfc",
@@ -828,12 +828,12 @@
       "vendor_logo": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=100&h=100&fit=crop",
       "website_url": "https://www.ubereats.com/lk",
       "status": "live",
-      "count": 5,
+      "count": 2,
       "offers": [
         {
           "id": "ubereats-dom-1",
-          "title": "Ceylonstar Coffee and Tea",
-          "description": "Uber Eats Sri Lanka promotion: Ceylonstar Coffee and Tea",
+          "title": "MaRah Deals",
+          "description": "Uber Eats Sri Lanka promotion: MaRah Deals",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -846,50 +846,8 @@
         },
         {
           "id": "ubereats-dom-2",
-          "title": "25% off",
-          "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 315.00 LKR 420.00\nMouthwash Icy Mint 200Ml - Clogard - SKU 000359",
-          "category": "Delivery Deals",
-          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-dom-3",
-          "title": "20% off",
-          "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
-          "category": "Delivery Deals",
-          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-dom-4",
-          "title": "5% off",
-          "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 650.75 LKR 685.00\nVanilla & Shea Butter Body Wash 250Ml - Velvet - SKU 005288",
-          "category": "Delivery Deals",
-          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-dom-5",
-          "title": "15% off",
-          "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
+          "title": "Supiridealz.lk",
+          "description": "Uber Eats Sri Lanka promotion: Supiridealz.lk",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -1618,8 +1576,8 @@
     },
     {
       "id": "ubereats-dom-1",
-      "title": "Ceylonstar Coffee and Tea",
-      "description": "Uber Eats Sri Lanka promotion: Ceylonstar Coffee and Tea",
+      "title": "MaRah Deals",
+      "description": "Uber Eats Sri Lanka promotion: MaRah Deals",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1632,50 +1590,8 @@
     },
     {
       "id": "ubereats-dom-2",
-      "title": "25% off",
-      "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 315.00 LKR 420.00\nMouthwash Icy Mint 200Ml - Clogard - SKU 000359",
-      "category": "Delivery Deals",
-      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-dom-3",
-      "title": "20% off",
-      "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
-      "category": "Delivery Deals",
-      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-dom-4",
-      "title": "5% off",
-      "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 650.75 LKR 685.00\nVanilla & Shea Butter Body Wash 250Ml - Velvet - SKU 005288",
-      "category": "Delivery Deals",
-      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-dom-5",
-      "title": "15% off",
-      "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
+      "title": "Supiridealz.lk",
+      "description": "Uber Eats Sri Lanka promotion: Supiridealz.lk",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1687,5 +1603,5 @@
       "vendor_name": "Uber Eats Sri Lanka"
     }
   ],
-  "last_updated": "2026-12-01T19:09:54.663580+00:00"
+  "last_updated": "2026-12-01T23:22:43.871642+00:00"
 }
