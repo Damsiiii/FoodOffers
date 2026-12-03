@@ -78,6 +78,19 @@
     "discounted_price": 2530.0
   },
   {
+    "id": "kfc-fb330519",
+    "title": "BUY 2 ZINGER BURGER & GET 1 FREE",
+    "description": "KFC Sri Lanka: BUY 2 ZINGER BURGER & GET 1 FREE",
+    "category": "Special Promotions",
+    "section": "promotions",
+    "image_url": "https://admin-kfc-web.azurewebsites.net/images/mainmenu/buy2zingerburgerget1free1fedfbea77264bdfa12d06a1ecdc283d.jpg",
+    "deal_type": "Special Promotion",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.kfc.lk/menu/promotions",
+    "location": "island-wide",
+    "discounted_price": 3180.0
+  },
+  {
     "id": "kfc-803f2b7d",
     "title": "CHRISTMAS BURGER COMBO",
     "description": "KFC Sri Lanka: Zinger 04 \nKochchi bite 08\nMega Pepsi 01",

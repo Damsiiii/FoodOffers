@@ -101,18 +101,8 @@
     "discounted_price": 4390.0
   },
   {
-    "id": "pizzahut-b328",
-    "title": "Offer 2 - Christmas Bundles",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/f8dbd9f9-9699-486a-8f2f-27613dbd4b30.jpg",
-    "deal_type": "Christmas Bundles Offers",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-1-for-grand-dipper"
-  },
-  {
     "id": "pizzahut-b294",
-    "title": "Offer 3 - Christmas Bundles",
+    "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
     "category": "Meal Deals",
     "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/517e2413-8653-4def-96d0-76bb5c0dd795.jpg",
@@ -122,7 +112,7 @@
   },
   {
     "id": "pizzahut-b295",
-    "title": "Offer 4 - Christmas Bundles",
+    "title": "Offer 3 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
     "category": "Meal Deals",
     "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/74ab1cb4-dab3-41fe-b04e-acd46a43bec7.jpg",
@@ -133,7 +123,7 @@
   },
   {
     "id": "pizzahut-b329",
-    "title": "Offer 5 - Christmas Bundles",
+    "title": "Offer 4 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
     "category": "Meal Deals",
     "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/fd13cc99-3df9-4760-b280-567f1627c399.jpg",
