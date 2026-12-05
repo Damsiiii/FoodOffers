@@ -78,32 +78,6 @@
     "discounted_price": 2530.0
   },
   {
-    "id": "kfc-a5149370",
-    "title": "10PC HOT DRUMLETS OFFER",
-    "description": "KFC Sri Lanka: 10PC HOT DRUMLETS OFFER",
-    "category": "Special Promotions",
-    "section": "promotions",
-    "image_url": "https://admin-kfc-web.azurewebsites.net/images/mainmenu/10pchotdrumletsofferf6b86bd367624639a6d526c0ec885cf7.jpg",
-    "deal_type": "Special Promotion",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.kfc.lk/menu/promotions",
-    "location": "island-wide",
-    "discounted_price": 1790.0
-  },
-  {
-    "id": "kfc-ef3fba98",
-    "title": "20PC HOT DRUMLETS OFFER",
-    "description": "KFC Sri Lanka: 20PC HOT DRUMLETS OFFER",
-    "category": "Special Promotions",
-    "section": "promotions",
-    "image_url": "https://admin-kfc-web.azurewebsites.net/images/mainmenu/20pchotdrumletsoffer4a1f6247bdc740e9a9f00a719bb744d4.jpg",
-    "deal_type": "Special Promotion",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.kfc.lk/menu/promotions",
-    "location": "island-wide",
-    "discounted_price": 3490.0
-  },
-  {
     "id": "kfc-803f2b7d",
     "title": "CHRISTMAS BURGER COMBO",
     "description": "KFC Sri Lanka: Zinger 04 \nKochchi bite 08\nMega Pepsi 01",
