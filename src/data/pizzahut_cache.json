@@ -130,36 +130,5 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-3-for-grand-dipper"
-  },
-  {
-    "id": "pizzahut-b238",
-    "title": "Offer 01 - Thrilling Thursday",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Thrilling Thursday",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/28b243d3-de82-4380-8c03-a3820040ca44.jpg",
-    "deal_type": "Thrilling Thursdays",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-1"
-  },
-  {
-    "id": "pizzahut-b239",
-    "title": "Offer 02 - Thrilling Thursday",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Thrilling Thursday",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/1d2921ac-066a-4da1-aba5-ab4c07f9ef76.jpg",
-    "deal_type": "Thrilling Thursdays",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-2"
-  },
-  {
-    "id": "pizzahut-b034",
-    "title": "Offer 03 - Thrilling Thursday",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Thrilling Thursday",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/60993f5a-2beb-436c-be53-f641fcecd2d4.jpg",
-    "deal_type": "Thrilling Thursdays",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursday-offer-03",
-    "discounted_price": 2750.0
   }
 ]
