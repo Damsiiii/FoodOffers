@@ -111,16 +111,6 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/dont-cook-tuesday-pan-and-ultimate-cheese"
   },
   {
-    "id": "pizzahut-b346",
-    "title": "Offer 1 - Monday Specials",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/a0e90990-a228-4ed0-8186-6d1839d4e4b1.jpg",
-    "deal_type": "Monday Specials",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/monday-specials-1000-off"
-  },
-  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -135,20 +125,10 @@
     "title": "Offer 2 - Dont Cook Tuesday",
     "description": "Pizza Hut Sri Lanka: ...",
     "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/5ec1b424-e319-4d3e-8f06-0c98beeef386.jpg",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/fba67664-27e2-43e3-99b0-2629105869db.jpg",
     "deal_type": "Don't Cook Tuesday",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/dont-cook-gd-offer"
-  },
-  {
-    "id": "pizzahut-b347",
-    "title": "Offer 2 - Monday Specials",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/a746b326-4c85-4d58-a8fd-95554e7a5ea1.jpg",
-    "deal_type": "Monday Specials",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/monday-specials-with-free-items"
   },
   {
     "id": "pizzahut-b295",
@@ -166,7 +146,7 @@
     "title": "Offer 3 - Dont Cook Tuesday",
     "description": "Pizza Hut Sri Lanka: ...",
     "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/e94eb3c0-dc03-416c-a6e0-89dbd4c9c058.jpg",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/9a819e9d-da80-42ac-a004-46dc441c8cd4.jpg",
     "deal_type": "Don't Cook Tuesday",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/dont-cook-tuesday-2025-medium-new",
