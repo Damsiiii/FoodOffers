@@ -90,6 +90,16 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/grand-dipper-flex-special-offer"
   },
   {
+    "id": "pizzahut-b349",
+    "title": "Mid Week Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/da1ab507-0692-4d49-9f4f-b97c781a2826.jpg",
+    "deal_type": "Mid Week Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/mid-week-garlic-lava-and-coke-for-1000-offer"
+  },
+  {
     "id": "pizzahut-b293",
     "title": "Offer 1 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
