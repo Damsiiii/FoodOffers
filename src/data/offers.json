@@ -2,7 +2,7 @@
   "total_vendors": 14,
   "live_vendors": 14,
   "fallback_vendors": 0,
-  "total_offers": 57,
+  "total_offers": 54,
   "vendors": [
     {
       "vendor_id": "kfc",
@@ -196,7 +196,7 @@
       "vendor_logo": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=100&h=100&fit=crop",
       "website_url": "https://www.pizzahut.lk",
       "status": "live",
-      "count": 16,
+      "count": 13,
       "offers": [
         {
           "id": "pizzahut-j431",
@@ -365,46 +365,6 @@
           "deal_type": "Christmas Bundles Offers",
           "valid_until": "Limited Time",
           "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-3-for-grand-dipper",
-          "is_fallback": false,
-          "vendor_id": "pizzahut",
-          "vendor_name": "Pizza Hut Sri Lanka"
-        },
-        {
-          "id": "pizzahut-b238",
-          "title": "Offer 01 - Thrilling Thursday",
-          "description": "Pizza Hut Sri Lanka: ...",
-          "category": "Thrilling Thursday",
-          "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/e1f5edae-813c-4526-957f-632e693ee58a.jpg",
-          "deal_type": "Thrilling Thursdays",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-1",
-          "is_fallback": false,
-          "vendor_id": "pizzahut",
-          "vendor_name": "Pizza Hut Sri Lanka"
-        },
-        {
-          "id": "pizzahut-b239",
-          "title": "Offer 02 - Thrilling Thursday",
-          "description": "Pizza Hut Sri Lanka: ...",
-          "category": "Thrilling Thursday",
-          "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/217ba205-93d3-4c0c-9708-e68d035901c4.jpg",
-          "deal_type": "Thrilling Thursdays",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-2",
-          "is_fallback": false,
-          "vendor_id": "pizzahut",
-          "vendor_name": "Pizza Hut Sri Lanka"
-        },
-        {
-          "id": "pizzahut-b034",
-          "title": "Offer 03 - Thrilling Thursday",
-          "description": "Pizza Hut Sri Lanka: ...",
-          "category": "Thrilling Thursday",
-          "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/ba6c3666-f3fb-4654-b2fa-3cd32c0324b2.jpg",
-          "deal_type": "Thrilling Thursdays",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursday-offer-03",
-          "discounted_price": 2750.0,
           "is_fallback": false,
           "vendor_id": "pizzahut",
           "vendor_name": "Pizza Hut Sri Lanka"
@@ -894,8 +854,8 @@
       "offers": [
         {
           "id": "ubereats-dom-1",
-          "title": "Value Deals",
-          "description": "Uber Eats Sri Lanka promotion: Value Deals",
+          "title": "25% off",
+          "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 423.75 LKR 565.00\nSuperior Heavy Flow 16 S - Fems - SKU 000561",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -908,8 +868,8 @@
         },
         {
           "id": "ubereats-dom-2",
-          "title": "Set Yoghurt Promo Pack (6X80G) - Kotmale - SKU 006412",
-          "description": "Uber Eats Sri Lanka promotion: LKR 400.00\nSet Yoghurt Promo Pack (6X80G) - Kotmale - SKU 006412",
+          "title": "20% off",
+          "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -922,8 +882,8 @@
         },
         {
           "id": "ubereats-dom-3",
-          "title": "Magic Offers LK",
-          "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
+          "title": "15% off",
+          "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -936,8 +896,8 @@
         },
         {
           "id": "ubereats-dom-4",
-          "title": "Coffee Colombo",
-          "description": "Uber Eats Sri Lanka promotion: Coffee Colombo",
+          "title": "5% off",
+          "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 650.75 LKR 685.00\nVanilla & Shea Butter Body Wash 250Ml - Velvet - SKU 005288",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -1304,46 +1264,6 @@
       "deal_type": "Christmas Bundles Offers",
       "valid_until": "Limited Time",
       "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-3-for-grand-dipper",
-      "is_fallback": false,
-      "vendor_id": "pizzahut",
-      "vendor_name": "Pizza Hut Sri Lanka"
-    },
-    {
-      "id": "pizzahut-b238",
-      "title": "Offer 01 - Thrilling Thursday",
-      "description": "Pizza Hut Sri Lanka: ...",
-      "category": "Thrilling Thursday",
-      "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/e1f5edae-813c-4526-957f-632e693ee58a.jpg",
-      "deal_type": "Thrilling Thursdays",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-1",
-      "is_fallback": false,
-      "vendor_id": "pizzahut",
-      "vendor_name": "Pizza Hut Sri Lanka"
-    },
-    {
-      "id": "pizzahut-b239",
-      "title": "Offer 02 - Thrilling Thursday",
-      "description": "Pizza Hut Sri Lanka: ...",
-      "category": "Thrilling Thursday",
-      "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/217ba205-93d3-4c0c-9708-e68d035901c4.jpg",
-      "deal_type": "Thrilling Thursdays",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-2",
-      "is_fallback": false,
-      "vendor_id": "pizzahut",
-      "vendor_name": "Pizza Hut Sri Lanka"
-    },
-    {
-      "id": "pizzahut-b034",
-      "title": "Offer 03 - Thrilling Thursday",
-      "description": "Pizza Hut Sri Lanka: ...",
-      "category": "Thrilling Thursday",
-      "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/ba6c3666-f3fb-4654-b2fa-3cd32c0324b2.jpg",
-      "deal_type": "Thrilling Thursdays",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursday-offer-03",
-      "discounted_price": 2750.0,
       "is_fallback": false,
       "vendor_id": "pizzahut",
       "vendor_name": "Pizza Hut Sri Lanka"
@@ -1728,8 +1648,8 @@
     },
     {
       "id": "ubereats-dom-1",
-      "title": "Value Deals",
-      "description": "Uber Eats Sri Lanka promotion: Value Deals",
+      "title": "25% off",
+      "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 423.75 LKR 565.00\nSuperior Heavy Flow 16 S - Fems - SKU 000561",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1742,8 +1662,8 @@
     },
     {
       "id": "ubereats-dom-2",
-      "title": "Set Yoghurt Promo Pack (6X80G) - Kotmale - SKU 006412",
-      "description": "Uber Eats Sri Lanka promotion: LKR 400.00\nSet Yoghurt Promo Pack (6X80G) - Kotmale - SKU 006412",
+      "title": "20% off",
+      "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1756,8 +1676,8 @@
     },
     {
       "id": "ubereats-dom-3",
-      "title": "Magic Offers LK",
-      "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
+      "title": "15% off",
+      "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1770,8 +1690,8 @@
     },
     {
       "id": "ubereats-dom-4",
-      "title": "Coffee Colombo",
-      "description": "Uber Eats Sri Lanka promotion: Coffee Colombo",
+      "title": "5% off",
+      "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 650.75 LKR 685.00\nVanilla & Shea Butter Body Wash 250Ml - Velvet - SKU 005288",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1783,5 +1703,5 @@
       "vendor_name": "Uber Eats Sri Lanka"
     }
   ],
-  "last_updated": "2026-12-17T17:17:40.068891+00:00"
+  "last_updated": "2026-12-17T18:39:38.917469+00:00"
 }
