@@ -2,7 +2,7 @@
   "total_vendors": 14,
   "live_vendors": 14,
   "fallback_vendors": 0,
-  "total_offers": 67,
+  "total_offers": 68,
   "vendors": [
     {
       "vendor_id": "kfc",
@@ -928,7 +928,7 @@
       "vendor_logo": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=100&h=100&fit=crop",
       "website_url": "https://www.ubereats.com/lk",
       "status": "live",
-      "count": 11,
+      "count": 12,
       "offers": [
         {
           "id": "ubereats-feed-1",
@@ -946,20 +946,6 @@
         },
         {
           "id": "ubereats-feed-2",
-          "title": "Parkridge Health Care Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Parkridge Health Care",
-          "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/8346500b17e1b5de1146a7624f74cf05/c9252e6c6cd289c588c3381bc77b1dfc.jpeg",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-feed-3",
           "title": "Celeste Daily Promotional Offer",
           "description": "Exclusive Uber Eats deal at Celeste Daily",
           "category": "Store Promos",
@@ -973,11 +959,11 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-4",
-          "title": "Keells Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Keells",
+          "id": "ubereats-feed-3",
+          "title": "Parkridge Health Care Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Parkridge Health Care",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/22b0e8727e4125a8cef792869cb1ee1c/27e61c23ec521f1402b99cf98d1d6682.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/8346500b17e1b5de1146a7624f74cf05/c9252e6c6cd289c588c3381bc77b1dfc.jpeg",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -987,7 +973,7 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-5",
+          "id": "ubereats-feed-4",
           "title": "Online Kade Promotional Offer",
           "description": "Exclusive Uber Eats deal at Online Kade",
           "category": "Store Promos",
@@ -1001,7 +987,7 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-6",
+          "id": "ubereats-feed-5",
           "title": "Celeste Promotional Offer",
           "description": "Exclusive Uber Eats deal at Celeste",
           "category": "Store Promos",
@@ -1015,11 +1001,25 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-7",
-          "title": "Qbic Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Qbic",
+          "id": "ubereats-feed-6",
+          "title": "Keells Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Keells",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/3119a9d7123ec1af3864663634eebfdf/aa13fff7e2466014ca51307be81e7738.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/22b0e8727e4125a8cef792869cb1ee1c/27e61c23ec521f1402b99cf98d1d6682.jpeg",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
+          "id": "ubereats-feed-7",
+          "title": "Catch Me Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Catch Me",
+          "category": "Store Promos",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/e00160507c2d4af52160b0bfcea54d67/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1044,10 +1044,10 @@
         },
         {
           "id": "ubereats-feed-9",
-          "title": "Tropical Fresh Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Tropical Fresh",
+          "title": "Walk-In Superstore Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Walk-In Superstore",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/17ea155f31a75e8eb561395a3d2e796a/16bb0a3ab8ea98cfe8906135767f7bf4.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/b87cea789143cbe98aa1286d88a06514/cdbf718e74f23061854f430977faed8b.png",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1058,10 +1058,10 @@
         },
         {
           "id": "ubereats-feed-10",
-          "title": "Catch Me Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Catch Me",
+          "title": "Qbic Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Qbic",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/e00160507c2d4af52160b0bfcea54d67/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/3119a9d7123ec1af3864663634eebfdf/aa13fff7e2466014ca51307be81e7738.jpeg",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1072,10 +1072,24 @@
         },
         {
           "id": "ubereats-feed-11",
-          "title": "Flowers by Haritha Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Flowers by Haritha",
+          "title": "Royal Super Food City Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Royal Super Food City",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d511d6e01c72c5929f6fc2d57d9685e7/5e48b5818af0117f322d7c4ae77977a8.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/fbebbeae8c276f2f2caf81883f7c52db/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
+          "id": "ubereats-feed-12",
+          "title": "Softlogic GLOMARK Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Softlogic GLOMARK",
+          "category": "Store Promos",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/621a7bc4295f2368e82878c3f3f2fe38/27e61c23ec521f1402b99cf98d1d6682.jpeg",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1916,20 +1930,6 @@
     },
     {
       "id": "ubereats-feed-2",
-      "title": "Parkridge Health Care Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Parkridge Health Care",
-      "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/8346500b17e1b5de1146a7624f74cf05/c9252e6c6cd289c588c3381bc77b1dfc.jpeg",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-feed-3",
       "title": "Celeste Daily Promotional Offer",
       "description": "Exclusive Uber Eats deal at Celeste Daily",
       "category": "Store Promos",
@@ -1943,11 +1943,11 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-4",
-      "title": "Keells Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Keells",
+      "id": "ubereats-feed-3",
+      "title": "Parkridge Health Care Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Parkridge Health Care",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/22b0e8727e4125a8cef792869cb1ee1c/27e61c23ec521f1402b99cf98d1d6682.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/8346500b17e1b5de1146a7624f74cf05/c9252e6c6cd289c588c3381bc77b1dfc.jpeg",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1957,7 +1957,7 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-5",
+      "id": "ubereats-feed-4",
       "title": "Online Kade Promotional Offer",
       "description": "Exclusive Uber Eats deal at Online Kade",
       "category": "Store Promos",
@@ -1971,7 +1971,7 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-6",
+      "id": "ubereats-feed-5",
       "title": "Celeste Promotional Offer",
       "description": "Exclusive Uber Eats deal at Celeste",
       "category": "Store Promos",
@@ -1985,11 +1985,25 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-7",
-      "title": "Qbic Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Qbic",
+      "id": "ubereats-feed-6",
+      "title": "Keells Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Keells",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/3119a9d7123ec1af3864663634eebfdf/aa13fff7e2466014ca51307be81e7738.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/22b0e8727e4125a8cef792869cb1ee1c/27e61c23ec521f1402b99cf98d1d6682.jpeg",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
+      "id": "ubereats-feed-7",
+      "title": "Catch Me Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Catch Me",
+      "category": "Store Promos",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/e00160507c2d4af52160b0bfcea54d67/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -2014,10 +2028,10 @@
     },
     {
       "id": "ubereats-feed-9",
-      "title": "Tropical Fresh Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Tropical Fresh",
+      "title": "Walk-In Superstore Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Walk-In Superstore",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/17ea155f31a75e8eb561395a3d2e796a/16bb0a3ab8ea98cfe8906135767f7bf4.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/b87cea789143cbe98aa1286d88a06514/cdbf718e74f23061854f430977faed8b.png",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -2028,10 +2042,10 @@
     },
     {
       "id": "ubereats-feed-10",
-      "title": "Catch Me Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Catch Me",
+      "title": "Qbic Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Qbic",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/e00160507c2d4af52160b0bfcea54d67/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/3119a9d7123ec1af3864663634eebfdf/aa13fff7e2466014ca51307be81e7738.jpeg",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -2042,10 +2056,24 @@
     },
     {
       "id": "ubereats-feed-11",
-      "title": "Flowers by Haritha Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Flowers by Haritha",
+      "title": "Royal Super Food City Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Royal Super Food City",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d511d6e01c72c5929f6fc2d57d9685e7/5e48b5818af0117f322d7c4ae77977a8.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/fbebbeae8c276f2f2caf81883f7c52db/4eed3468b168fc6e31dff0bb81a347bc.jpeg",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
+      "id": "ubereats-feed-12",
+      "title": "Softlogic GLOMARK Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Softlogic GLOMARK",
+      "category": "Store Promos",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/621a7bc4295f2368e82878c3f3f2fe38/27e61c23ec521f1402b99cf98d1d6682.jpeg",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -2055,5 +2083,5 @@
       "vendor_name": "Uber Eats Sri Lanka"
     }
   ],
-  "last_updated": "2026-12-19T13:01:54.820786+00:00"
+  "last_updated": "2026-12-19T15:07:12.807106+00:00"
 }
