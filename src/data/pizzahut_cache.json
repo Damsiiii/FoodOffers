@@ -90,6 +90,16 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/grand-dipper-flex-special-offer"
   },
   {
+    "id": "pizzahut-b357",
+    "title": "Offer 1 - BOC Cards",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/1caeceeb-df81-4b03-9133-1c7da611a4d8.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/boc-bogo-offer-1"
+  },
+  {
     "id": "pizzahut-b293",
     "title": "Offer 1 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -111,6 +121,16 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/weekend-vibes1-buy-2-large-pan1-get-2000-off"
   },
   {
+    "id": "pizzahut-b358",
+    "title": "Offer 2 - BOC Cards",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/1caeceeb-df81-4b03-9133-1c7da611a4d8.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/boc-bogo-offer-2"
+  },
+  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -129,6 +149,16 @@
     "deal_type": "Weekend Vibes",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/weekend-vibe-buy-2-large-pan-get-1-free"
+  },
+  {
+    "id": "pizzahut-b359",
+    "title": "Offer 3 - BOC Cards",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/1caeceeb-df81-4b03-9133-1c7da611a4d8.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/boc-bogo-offer-3"
   },
   {
     "id": "pizzahut-b295",
