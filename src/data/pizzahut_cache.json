@@ -101,6 +101,16 @@
     "discounted_price": 4390.0
   },
   {
+    "id": "pizzahut-b378",
+    "title": "Offer 1 - Mid Week Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/2c2a17e5-1886-4836-a14b-7ea0b3c5ed61.jpg",
+    "deal_type": "Mid Week Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/mid-week-offer-01"
+  },
+  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -109,6 +119,16 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundles-offer-2"
+  },
+  {
+    "id": "pizzahut-b380",
+    "title": "Offer 2 - Mid Week Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/0b347f78-609e-415e-a14e-22ae20cf7d13.jpg",
+    "deal_type": "Mid Week Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/mid-week-offer-02"
   },
   {
     "id": "pizzahut-b295",
@@ -122,6 +142,16 @@
     "discounted_price": 8290.0
   },
   {
+    "id": "pizzahut-b381",
+    "title": "Offer 3 - Mid Week Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/d2d8650d-af05-4748-9be5-b320d88485a4.jpg",
+    "deal_type": "Mid Week Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/mid-week-offer-03"
+  },
+  {
     "id": "pizzahut-b329",
     "title": "Offer 4 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -130,5 +160,15 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-3-for-grand-dipper"
+  },
+  {
+    "id": "pizzahut-b382",
+    "title": "Offer 4 - Mid Week Specials",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/717ff7f5-bca1-4214-9543-f0a38f1b8bdd.jpg",
+    "deal_type": "Mid Week Specials",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/mid-week-offer-04"
   }
 ]
