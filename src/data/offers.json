@@ -2,7 +2,7 @@
   "total_vendors": 14,
   "live_vendors": 14,
   "fallback_vendors": 0,
-  "total_offers": 60,
+  "total_offers": 58,
   "vendors": [
     {
       "vendor_id": "kfc",
@@ -196,7 +196,7 @@
       "vendor_logo": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=100&h=100&fit=crop",
       "website_url": "https://www.pizzahut.lk",
       "status": "live",
-      "count": 15,
+      "count": 13,
       "offers": [
         {
           "id": "pizzahut-j431",
@@ -368,32 +368,6 @@
           "is_fallback": false,
           "vendor_id": "pizzahut",
           "vendor_name": "Pizza Hut Sri Lanka"
-        },
-        {
-          "id": "pizzahut-b238",
-          "title": "Offer 01 - Thrilling Thursday",
-          "description": "Pizza Hut Sri Lanka: ...",
-          "category": "Thrilling Thursday",
-          "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/085a0ba2-155f-483e-aaba-396bc112e6f0.jpg",
-          "deal_type": "Thrilling Thursdays",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-1",
-          "is_fallback": false,
-          "vendor_id": "pizzahut",
-          "vendor_name": "Pizza Hut Sri Lanka"
-        },
-        {
-          "id": "pizzahut-b239",
-          "title": "Offer 02 - Thrilling Thursday",
-          "description": "Pizza Hut Sri Lanka: ...",
-          "category": "Thrilling Thursday",
-          "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/f4c30ded-69cc-4c84-9e1e-310d4178459d.jpg",
-          "deal_type": "Thrilling Thursdays",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-2",
-          "is_fallback": false,
-          "vendor_id": "pizzahut",
-          "vendor_name": "Pizza Hut Sri Lanka"
         }
       ]
     },
@@ -405,20 +379,6 @@
       "status": "live",
       "count": 3,
       "offers": [
-        {
-          "id": "dominos-4d261f14",
-          "title": "Domino's Special Offer",
-          "description": "Domino's Sri Lanka promotion. See website for full details.",
-          "category": "Pizza Deals",
-          "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Banners_400x220_202412191734592455_202505051746430766_202604091775725785_202607081783486868_202607301785413508_202608201787197550_202610201792481903_202610201792482178_202610201792482492.jpg",
-          "deal_type": "Special Promotion",
-          "valid_until": "Limited Time",
-          "source_url": "https://pizzaonline.dominoslk.com/",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "dominos",
-          "vendor_name": "Domino's Pizza Sri Lanka"
-        },
         {
           "id": "dominos-6fe75b2e",
           "title": "Domino's Party Pack",
@@ -439,6 +399,20 @@
           "description": "Domino's Sri Lanka promotion. See website for full details.",
           "category": "Pizza Deals",
           "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Chicken_Fiesta_Top_Home_Banner__202402271709034005_202406131718258685_202412191734592482_202505051746431572_202605271779863407_202605291780045112_202607081783486858_202608211787286496_202608211787308335_202610011790827654_202610021790916092_202610021790916507_202610091791520546_202610201792479898_202610201792480217_202610211792589840_202610211792590139_202610211792590423_202610271793084549_202610281793165020_202610281793165288_202610281793165562.jpg",
+          "deal_type": "Special Promotion",
+          "valid_until": "Limited Time",
+          "source_url": "https://pizzaonline.dominoslk.com/",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "dominos",
+          "vendor_name": "Domino's Pizza Sri Lanka"
+        },
+        {
+          "id": "dominos-4d261f14",
+          "title": "Domino's Special Offer",
+          "description": "Domino's Sri Lanka promotion. See website for full details.",
+          "category": "Pizza Deals",
+          "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Banners_400x220_202412191734592455_202505051746430766_202604091775725785_202607081783486868_202607301785413508_202608201787197550_202610201792481903_202610201792482178_202610201792482492.jpg",
           "deal_type": "Special Promotion",
           "valid_until": "Limited Time",
           "source_url": "https://pizzaonline.dominoslk.com/",
@@ -894,20 +868,6 @@
         },
         {
           "id": "ubereats-dom-2",
-          "title": "Saveira Indian Restaurant",
-          "description": "Uber Eats Sri Lanka promotion: Saveira Indian Restaurant",
-          "category": "Delivery Deals",
-          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-dom-3",
           "title": "25% off",
           "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 423.75 LKR 565.00\nSuperior Heavy Flow 16 S - Fems - SKU 000561",
           "category": "Delivery Deals",
@@ -921,7 +881,7 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-dom-4",
+          "id": "ubereats-dom-3",
           "title": "20% off",
           "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
           "category": "Delivery Deals",
@@ -935,21 +895,7 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-dom-5",
-          "title": "5% off",
-          "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 375.25 LKR 395.00\nRose Hand Wash Refill Pack 200Ml - Velvet - SKU 005290",
-          "category": "Delivery Deals",
-          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-dom-6",
+          "id": "ubereats-dom-4",
           "title": "15% off",
           "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
           "category": "Delivery Deals",
@@ -963,9 +909,37 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
+          "id": "ubereats-dom-5",
+          "title": "Powder Dry-Roll-On Deodorant 25Ml with free Facial Tissue Pack- Rexona - SKU 006601",
+          "description": "Uber Eats Sri Lanka promotion: LKR 470.00\nPowder Dry-Roll-On Deodorant 25Ml with free Facial Tissue Pack- Rexona - SKU 006601",
+          "category": "Delivery Deals",
+          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
+          "id": "ubereats-dom-6",
+          "title": "5% off",
+          "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 375.25 LKR 395.00\nRose Hand Wash Refill Pack 200Ml - Velvet - SKU 005290",
+          "category": "Delivery Deals",
+          "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
           "id": "ubereats-dom-7",
-          "title": "Magic Offers LK",
-          "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
+          "title": "Aloe Vera Roll-On Women Deodorant 25Ml with free Facial Tissue Pack - Rexona - SKU 006605",
+          "description": "Uber Eats Sri Lanka promotion: LKR 470.00\nAloe Vera Roll-On Women Deodorant 25Ml with free Facial Tissue Pack - Rexona - SKU 006605",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -978,8 +952,8 @@
         },
         {
           "id": "ubereats-dom-8",
-          "title": "Coffee Colombo",
-          "description": "Uber Eats Sri Lanka promotion: Coffee Colombo",
+          "title": "Magic Offers LK",
+          "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
           "category": "Delivery Deals",
           "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
           "deal_type": "Uber Eats Offer",
@@ -1351,46 +1325,6 @@
       "vendor_name": "Pizza Hut Sri Lanka"
     },
     {
-      "id": "pizzahut-b238",
-      "title": "Offer 01 - Thrilling Thursday",
-      "description": "Pizza Hut Sri Lanka: ...",
-      "category": "Thrilling Thursday",
-      "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/085a0ba2-155f-483e-aaba-396bc112e6f0.jpg",
-      "deal_type": "Thrilling Thursdays",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-1",
-      "is_fallback": false,
-      "vendor_id": "pizzahut",
-      "vendor_name": "Pizza Hut Sri Lanka"
-    },
-    {
-      "id": "pizzahut-b239",
-      "title": "Offer 02 - Thrilling Thursday",
-      "description": "Pizza Hut Sri Lanka: ...",
-      "category": "Thrilling Thursday",
-      "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/f4c30ded-69cc-4c84-9e1e-310d4178459d.jpg",
-      "deal_type": "Thrilling Thursdays",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.pizzahut.lk/menu/promo/thrilling-thursdays-202610-offer-2",
-      "is_fallback": false,
-      "vendor_id": "pizzahut",
-      "vendor_name": "Pizza Hut Sri Lanka"
-    },
-    {
-      "id": "dominos-4d261f14",
-      "title": "Domino's Special Offer",
-      "description": "Domino's Sri Lanka promotion. See website for full details.",
-      "category": "Pizza Deals",
-      "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Banners_400x220_202412191734592455_202505051746430766_202604091775725785_202607081783486868_202607301785413508_202608201787197550_202610201792481903_202610201792482178_202610201792482492.jpg",
-      "deal_type": "Special Promotion",
-      "valid_until": "Limited Time",
-      "source_url": "https://pizzaonline.dominoslk.com/",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "dominos",
-      "vendor_name": "Domino's Pizza Sri Lanka"
-    },
-    {
       "id": "dominos-6fe75b2e",
       "title": "Domino's Party Pack",
       "description": "Domino's Sri Lanka promotion. See website for full details.",
@@ -1410,6 +1344,20 @@
       "description": "Domino's Sri Lanka promotion. See website for full details.",
       "category": "Pizza Deals",
       "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Chicken_Fiesta_Top_Home_Banner__202402271709034005_202406131718258685_202412191734592482_202505051746431572_202605271779863407_202605291780045112_202607081783486858_202608211787286496_202608211787308335_202610011790827654_202610021790916092_202610021790916507_202610091791520546_202610201792479898_202610201792480217_202610211792589840_202610211792590139_202610211792590423_202610271793084549_202610281793165020_202610281793165288_202610281793165562.jpg",
+      "deal_type": "Special Promotion",
+      "valid_until": "Limited Time",
+      "source_url": "https://pizzaonline.dominoslk.com/",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "dominos",
+      "vendor_name": "Domino's Pizza Sri Lanka"
+    },
+    {
+      "id": "dominos-4d261f14",
+      "title": "Domino's Special Offer",
+      "description": "Domino's Sri Lanka promotion. See website for full details.",
+      "category": "Pizza Deals",
+      "image_url": "https://apis.dominoslk.com/olo-lka-prod-api/images/Banners_400x220_202412191734592455_202505051746430766_202604091775725785_202607081783486868_202607301785413508_202608201787197550_202610201792481903_202610201792482178_202610201792482492.jpg",
       "deal_type": "Special Promotion",
       "valid_until": "Limited Time",
       "source_url": "https://pizzaonline.dominoslk.com/",
@@ -1770,20 +1718,6 @@
     },
     {
       "id": "ubereats-dom-2",
-      "title": "Saveira Indian Restaurant",
-      "description": "Uber Eats Sri Lanka promotion: Saveira Indian Restaurant",
-      "category": "Delivery Deals",
-      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-dom-3",
       "title": "25% off",
       "description": "Uber Eats Sri Lanka promotion: 25% off\nLKR 423.75 LKR 565.00\nSuperior Heavy Flow 16 S - Fems - SKU 000561",
       "category": "Delivery Deals",
@@ -1797,7 +1731,7 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-dom-4",
+      "id": "ubereats-dom-3",
       "title": "20% off",
       "description": "Uber Eats Sri Lanka promotion: 20% off\nLKR 280.00 LKR 350.00\nKitchen Fresh Hand Wash With Orange & Lemon Refill Pouch 180Ml - Lifeb",
       "category": "Delivery Deals",
@@ -1811,21 +1745,7 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-dom-5",
-      "title": "5% off",
-      "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 375.25 LKR 395.00\nRose Hand Wash Refill Pack 200Ml - Velvet - SKU 005290",
-      "category": "Delivery Deals",
-      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-dom-6",
+      "id": "ubereats-dom-4",
       "title": "15% off",
       "description": "Uber Eats Sri Lanka promotion: 15% off\nLKR 1,402.50 LKR 1,650.00\nGluta-Hya Serum Burst Dewy Radiance Gel Creme 170Ml - Vaseline - S",
       "category": "Delivery Deals",
@@ -1839,9 +1759,37 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
+      "id": "ubereats-dom-5",
+      "title": "Powder Dry-Roll-On Deodorant 25Ml with free Facial Tissue Pack- Rexona - SKU 006601",
+      "description": "Uber Eats Sri Lanka promotion: LKR 470.00\nPowder Dry-Roll-On Deodorant 25Ml with free Facial Tissue Pack- Rexona - SKU 006601",
+      "category": "Delivery Deals",
+      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
+      "id": "ubereats-dom-6",
+      "title": "5% off",
+      "description": "Uber Eats Sri Lanka promotion: 5% off\nLKR 375.25 LKR 395.00\nRose Hand Wash Refill Pack 200Ml - Velvet - SKU 005290",
+      "category": "Delivery Deals",
+      "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
       "id": "ubereats-dom-7",
-      "title": "Magic Offers LK",
-      "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
+      "title": "Aloe Vera Roll-On Women Deodorant 25Ml with free Facial Tissue Pack - Rexona - SKU 006605",
+      "description": "Uber Eats Sri Lanka promotion: LKR 470.00\nAloe Vera Roll-On Women Deodorant 25Ml with free Facial Tissue Pack - Rexona - SKU 006605",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1854,8 +1802,8 @@
     },
     {
       "id": "ubereats-dom-8",
-      "title": "Coffee Colombo",
-      "description": "Uber Eats Sri Lanka promotion: Coffee Colombo",
+      "title": "Magic Offers LK",
+      "description": "Uber Eats Sri Lanka promotion: Magic Offers LK",
       "category": "Delivery Deals",
       "image_url": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=500&fit=crop",
       "deal_type": "Uber Eats Offer",
@@ -1867,5 +1815,5 @@
       "vendor_name": "Uber Eats Sri Lanka"
     }
   ],
-  "last_updated": "2026-12-24T16:43:50.993305+00:00"
+  "last_updated": "2026-12-24T17:52:53.679947+00:00"
 }
