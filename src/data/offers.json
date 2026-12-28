@@ -2,7 +2,7 @@
   "total_vendors": 14,
   "live_vendors": 14,
   "fallback_vendors": 0,
-  "total_offers": 57,
+  "total_offers": 62,
   "vendors": [
     {
       "vendor_id": "kfc",
@@ -770,8 +770,79 @@
       "vendor_logo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=100&h=100&fit=crop",
       "website_url": "https://breadtalk.lk",
       "status": "live",
-      "count": 0,
-      "offers": []
+      "count": 5,
+      "offers": [
+        {
+          "id": "bt-promo-1",
+          "title": "BreadTalk Pastry Bundle",
+          "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+          "category": "Pastries & Bread",
+          "image_url": "https://breadtalk.lk/wp-content/uploads/elementor/thumbs/bundle-removebg-preview-rndh7iebwz2orl5h6kxs1vynyqrhse984pvy0kaiyc.png",
+          "deal_type": "Official Banner",
+          "valid_until": "Limited Time",
+          "source_url": "https://breadtalk.lk",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "breadtalk",
+          "vendor_name": "BreadTalk Sri Lanka"
+        },
+        {
+          "id": "bt-promo-2",
+          "title": "BreadTalk Pastry Bundle",
+          "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+          "category": "Pastries & Bread",
+          "image_url": "https://breadtalk.lk/wp-content/uploads/elementor/thumbs/bundle-removebg-preview-rndh7iebwz2orl5h6kxs1vynyqrhse984pvy0kaiyc.png",
+          "deal_type": "Official Banner",
+          "valid_until": "Limited Time",
+          "source_url": "https://breadtalk.lk",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "breadtalk",
+          "vendor_name": "BreadTalk Sri Lanka"
+        },
+        {
+          "id": "bt-promo-3",
+          "title": "BreadTalk Pastry Bundle",
+          "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+          "category": "Pastries & Bread",
+          "image_url": "https://breadtalk.lk/wp-content/uploads/2025/05/BreadTalkSlider01-2.jpg",
+          "deal_type": "Official Banner",
+          "valid_until": "Limited Time",
+          "source_url": "https://breadtalk.lk",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "breadtalk",
+          "vendor_name": "BreadTalk Sri Lanka"
+        },
+        {
+          "id": "bt-promo-4",
+          "title": "BreadTalk SL",
+          "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+          "category": "Pastries & Bread",
+          "image_url": "https://breadtalk.lk/wp-content/uploads/2025/05/BreadTalkMobileSlider01-1.jpg",
+          "deal_type": "Official Banner",
+          "valid_until": "Limited Time",
+          "source_url": "https://breadtalk.lk",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "breadtalk",
+          "vendor_name": "BreadTalk Sri Lanka"
+        },
+        {
+          "id": "bt-promo-5",
+          "title": "BreadTalk Pastry Bundle",
+          "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+          "category": "Pastries & Bread",
+          "image_url": "https://breadtalk.lk/wp-content/uploads/2025/04/bundle.png",
+          "deal_type": "Official Banner",
+          "valid_until": "Limited Time",
+          "source_url": "https://breadtalk.lk",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "breadtalk",
+          "vendor_name": "BreadTalk Sri Lanka"
+        }
+      ]
     },
     {
       "vendor_id": "ubereats",
@@ -839,20 +910,6 @@
         },
         {
           "id": "ubereats-feed-5",
-          "title": "Supermart Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Supermart",
-          "category": "Store Promos",
-          "image_url": "https://d1ralsognjng37.cloudfront.net/ff24a44b-49e8-4cb4-a54a-d5e1fed45671.jpeg",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-feed-6",
           "title": "Eveyoed Promotional Offer",
           "description": "Exclusive Uber Eats deal at Eveyoed",
           "category": "Store Promos",
@@ -866,7 +923,7 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-7",
+          "id": "ubereats-feed-6",
           "title": "ZZ Mobile Accessories Promotional Offer",
           "description": "Exclusive Uber Eats deal at ZZ Mobile Accessories",
           "category": "Store Promos",
@@ -880,35 +937,21 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
+          "id": "ubereats-feed-7",
+          "title": "Supermart Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Supermart",
+          "category": "Store Promos",
+          "image_url": "https://d1ralsognjng37.cloudfront.net/ff24a44b-49e8-4cb4-a54a-d5e1fed45671.jpeg",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
           "id": "ubereats-feed-8",
-          "title": "Fish Food & Essentials Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Fish Food & Essentials",
-          "category": "Store Promos",
-          "image_url": "https://d1ralsognjng37.cloudfront.net/4d21e026-0475-4919-9734-d8b9b9e95767.jpeg",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-feed-9",
-          "title": "Saphera Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Saphera",
-          "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d009afb31b27933fdd845f00251894cc/db809eadd12d21eb61044e0f3bf7c9b7.jpeg",
-          "deal_type": "Uber Eats Offer",
-          "valid_until": "Limited Time",
-          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-          "location": "colombo",
-          "is_fallback": false,
-          "vendor_id": "ubereats",
-          "vendor_name": "Uber Eats Sri Lanka"
-        },
-        {
-          "id": "ubereats-feed-10",
           "title": "Sparkling Mini Mart Promotional Offer",
           "description": "Exclusive Uber Eats deal at Sparkling Mini Mart",
           "category": "Store Promos",
@@ -922,7 +965,21 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-11",
+          "id": "ubereats-feed-9",
+          "title": "Fish Food & Essentials Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Fish Food & Essentials",
+          "category": "Store Promos",
+          "image_url": "https://d1ralsognjng37.cloudfront.net/4d21e026-0475-4919-9734-d8b9b9e95767.jpeg",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
+          "id": "ubereats-feed-10",
           "title": "New Fashion Promotional Offer",
           "description": "Exclusive Uber Eats deal at New Fashion",
           "category": "Store Promos",
@@ -936,11 +993,25 @@
           "vendor_name": "Uber Eats Sri Lanka"
         },
         {
-          "id": "ubereats-feed-12",
-          "title": "Catsby Promotional Offer",
-          "description": "Exclusive Uber Eats deal at Catsby",
+          "id": "ubereats-feed-11",
+          "title": "AJ Styles Promotional Offer",
+          "description": "Exclusive Uber Eats deal at AJ Styles",
           "category": "Store Promos",
-          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/a72f80f59074818cc72517e206aace34/3ac2b39ad528f8c8c5dc77c59abb683d.jpeg",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/fdcf761dfbdc940b80ea60454da81175/268ee1a1296808aa6eae11eb597de84d.jpeg",
+          "deal_type": "Uber Eats Offer",
+          "valid_until": "Limited Time",
+          "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+          "location": "colombo",
+          "is_fallback": false,
+          "vendor_id": "ubereats",
+          "vendor_name": "Uber Eats Sri Lanka"
+        },
+        {
+          "id": "ubereats-feed-12",
+          "title": "Saphera Promotional Offer",
+          "description": "Exclusive Uber Eats deal at Saphera",
+          "category": "Store Promos",
+          "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d009afb31b27933fdd845f00251894cc/db809eadd12d21eb61044e0f3bf7c9b7.jpeg",
           "deal_type": "Uber Eats Offer",
           "valid_until": "Limited Time",
           "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1618,6 +1689,76 @@
       "vendor_name": "Chinese Dragon Cafe"
     },
     {
+      "id": "bt-promo-1",
+      "title": "BreadTalk Pastry Bundle",
+      "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+      "category": "Pastries & Bread",
+      "image_url": "https://breadtalk.lk/wp-content/uploads/elementor/thumbs/bundle-removebg-preview-rndh7iebwz2orl5h6kxs1vynyqrhse984pvy0kaiyc.png",
+      "deal_type": "Official Banner",
+      "valid_until": "Limited Time",
+      "source_url": "https://breadtalk.lk",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "breadtalk",
+      "vendor_name": "BreadTalk Sri Lanka"
+    },
+    {
+      "id": "bt-promo-2",
+      "title": "BreadTalk Pastry Bundle",
+      "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+      "category": "Pastries & Bread",
+      "image_url": "https://breadtalk.lk/wp-content/uploads/elementor/thumbs/bundle-removebg-preview-rndh7iebwz2orl5h6kxs1vynyqrhse984pvy0kaiyc.png",
+      "deal_type": "Official Banner",
+      "valid_until": "Limited Time",
+      "source_url": "https://breadtalk.lk",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "breadtalk",
+      "vendor_name": "BreadTalk Sri Lanka"
+    },
+    {
+      "id": "bt-promo-3",
+      "title": "BreadTalk Pastry Bundle",
+      "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+      "category": "Pastries & Bread",
+      "image_url": "https://breadtalk.lk/wp-content/uploads/2025/05/BreadTalkSlider01-2.jpg",
+      "deal_type": "Official Banner",
+      "valid_until": "Limited Time",
+      "source_url": "https://breadtalk.lk",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "breadtalk",
+      "vendor_name": "BreadTalk Sri Lanka"
+    },
+    {
+      "id": "bt-promo-4",
+      "title": "BreadTalk SL",
+      "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+      "category": "Pastries & Bread",
+      "image_url": "https://breadtalk.lk/wp-content/uploads/2025/05/BreadTalkMobileSlider01-1.jpg",
+      "deal_type": "Official Banner",
+      "valid_until": "Limited Time",
+      "source_url": "https://breadtalk.lk",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "breadtalk",
+      "vendor_name": "BreadTalk Sri Lanka"
+    },
+    {
+      "id": "bt-promo-5",
+      "title": "BreadTalk Pastry Bundle",
+      "description": "BreadTalk Sri Lanka artisan bakery bundle promotion.",
+      "category": "Pastries & Bread",
+      "image_url": "https://breadtalk.lk/wp-content/uploads/2025/04/bundle.png",
+      "deal_type": "Official Banner",
+      "valid_until": "Limited Time",
+      "source_url": "https://breadtalk.lk",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "breadtalk",
+      "vendor_name": "BreadTalk Sri Lanka"
+    },
+    {
       "id": "ubereats-feed-1",
       "title": "Online Kade Promotional Offer",
       "description": "Exclusive Uber Eats deal at Online Kade",
@@ -1675,20 +1816,6 @@
     },
     {
       "id": "ubereats-feed-5",
-      "title": "Supermart Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Supermart",
-      "category": "Store Promos",
-      "image_url": "https://d1ralsognjng37.cloudfront.net/ff24a44b-49e8-4cb4-a54a-d5e1fed45671.jpeg",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-feed-6",
       "title": "Eveyoed Promotional Offer",
       "description": "Exclusive Uber Eats deal at Eveyoed",
       "category": "Store Promos",
@@ -1702,7 +1829,7 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-7",
+      "id": "ubereats-feed-6",
       "title": "ZZ Mobile Accessories Promotional Offer",
       "description": "Exclusive Uber Eats deal at ZZ Mobile Accessories",
       "category": "Store Promos",
@@ -1716,35 +1843,21 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
+      "id": "ubereats-feed-7",
+      "title": "Supermart Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Supermart",
+      "category": "Store Promos",
+      "image_url": "https://d1ralsognjng37.cloudfront.net/ff24a44b-49e8-4cb4-a54a-d5e1fed45671.jpeg",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
       "id": "ubereats-feed-8",
-      "title": "Fish Food & Essentials Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Fish Food & Essentials",
-      "category": "Store Promos",
-      "image_url": "https://d1ralsognjng37.cloudfront.net/4d21e026-0475-4919-9734-d8b9b9e95767.jpeg",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-feed-9",
-      "title": "Saphera Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Saphera",
-      "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d009afb31b27933fdd845f00251894cc/db809eadd12d21eb61044e0f3bf7c9b7.jpeg",
-      "deal_type": "Uber Eats Offer",
-      "valid_until": "Limited Time",
-      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
-      "location": "colombo",
-      "is_fallback": false,
-      "vendor_id": "ubereats",
-      "vendor_name": "Uber Eats Sri Lanka"
-    },
-    {
-      "id": "ubereats-feed-10",
       "title": "Sparkling Mini Mart Promotional Offer",
       "description": "Exclusive Uber Eats deal at Sparkling Mini Mart",
       "category": "Store Promos",
@@ -1758,7 +1871,21 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-11",
+      "id": "ubereats-feed-9",
+      "title": "Fish Food & Essentials Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Fish Food & Essentials",
+      "category": "Store Promos",
+      "image_url": "https://d1ralsognjng37.cloudfront.net/4d21e026-0475-4919-9734-d8b9b9e95767.jpeg",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
+      "id": "ubereats-feed-10",
       "title": "New Fashion Promotional Offer",
       "description": "Exclusive Uber Eats deal at New Fashion",
       "category": "Store Promos",
@@ -1772,11 +1899,25 @@
       "vendor_name": "Uber Eats Sri Lanka"
     },
     {
-      "id": "ubereats-feed-12",
-      "title": "Catsby Promotional Offer",
-      "description": "Exclusive Uber Eats deal at Catsby",
+      "id": "ubereats-feed-11",
+      "title": "AJ Styles Promotional Offer",
+      "description": "Exclusive Uber Eats deal at AJ Styles",
       "category": "Store Promos",
-      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/a72f80f59074818cc72517e206aace34/3ac2b39ad528f8c8c5dc77c59abb683d.jpeg",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/fdcf761dfbdc940b80ea60454da81175/268ee1a1296808aa6eae11eb597de84d.jpeg",
+      "deal_type": "Uber Eats Offer",
+      "valid_until": "Limited Time",
+      "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
+      "location": "colombo",
+      "is_fallback": false,
+      "vendor_id": "ubereats",
+      "vendor_name": "Uber Eats Sri Lanka"
+    },
+    {
+      "id": "ubereats-feed-12",
+      "title": "Saphera Promotional Offer",
+      "description": "Exclusive Uber Eats deal at Saphera",
+      "category": "Store Promos",
+      "image_url": "https://tb-static.uber.com/prod/image-proc/processed_images/d009afb31b27933fdd845f00251894cc/db809eadd12d21eb61044e0f3bf7c9b7.jpeg",
       "deal_type": "Uber Eats Offer",
       "valid_until": "Limited Time",
       "source_url": "https://www.ubereats.com/lk/feed?pl=eyJhZGRyZXNzIjogIkNvbG9tYm8sIFNyaSBMYW5rYSIsICJsYXRpdHVkZSI6IDYuOTI3MSwgImxvbmdpdHVkZSI6IDc5Ljg2MTJ9",
@@ -1786,5 +1927,5 @@
       "vendor_name": "Uber Eats Sri Lanka"
     }
   ],
-  "last_updated": "2026-12-28T21:38:27.977377+00:00"
+  "last_updated": "2026-12-28T23:32:18.626279+00:00"
 }
