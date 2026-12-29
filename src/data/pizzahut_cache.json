@@ -101,16 +101,6 @@
     "discounted_price": 4390.0
   },
   {
-    "id": "pizzahut-j950",
-    "title": "Offer 1 - Dont Cook Tuesday",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/624d1b44-7f9a-4301-ad84-8ad89aa42934.jpg",
-    "deal_type": "Don't Cook Tuesday",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/dont-cook-tuesday-pan-and-ultimate-cheese"
-  },
-  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -119,16 +109,6 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundles-offer-2"
-  },
-  {
-    "id": "pizzahut-j961",
-    "title": "Offer 2 - Dont Cook Tuesday",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/0807cb0e-85b7-4538-9438-8251b611cfa4.jpg",
-    "deal_type": "Don't Cook Tuesday",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/dont-cook-gd-offer"
   },
   {
     "id": "pizzahut-b295",
