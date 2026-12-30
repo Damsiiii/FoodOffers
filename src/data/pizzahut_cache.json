@@ -101,6 +101,16 @@
     "discounted_price": 4390.0
   },
   {
+    "id": "pizzahut-b138",
+    "title": "Offer 1 - Peoples Bank Card Offer",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/fa15bb21-3dda-4b7c-ab61-4d8102398135.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/peoples-bank-bogo-lp-to-lp"
+  },
+  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -109,6 +119,16 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundles-offer-2"
+  },
+  {
+    "id": "pizzahut-b139",
+    "title": "Offer 2 - Peoples Bank Card Offer",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/959a52b4-6b89-400a-9911-e95008a56ed6.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/peoples-bank-bogo-gd-to-lp-web"
   },
   {
     "id": "pizzahut-b295",
@@ -120,6 +140,16 @@
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundles-offer-3",
     "discounted_price": 8290.0
+  },
+  {
+    "id": "pizzahut-b142",
+    "title": "Offer 3 - Peoples Bank Card Offer",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/a689b725-52ef-4eeb-abb7-d63ff5274342.jpg",
+    "deal_type": "Card Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/peoples-bank-bogo-gd-to-gd-web"
   },
   {
     "id": "pizzahut-b329",
