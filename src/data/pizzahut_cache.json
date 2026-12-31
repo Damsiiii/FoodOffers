@@ -101,6 +101,16 @@
     "discounted_price": 4390.0
   },
   {
+    "id": "pizzahut-b361",
+    "title": "Offer 1 - Year End Offers",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/8478ce25-deaa-4408-86dc-15e1b133f0d8.jpg",
+    "deal_type": "Year End Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-lp-free-offer"
+  },
+  {
     "id": "pizzahut-b294",
     "title": "Offer 2 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -109,6 +119,16 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundles-offer-2"
+  },
+  {
+    "id": "pizzahut-b362",
+    "title": "Offer 2 - Year End Offers",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/9c0de618-8735-4e7d-b7b7-3b6ccc2214f3.jpg",
+    "deal_type": "Year End Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-lp-offer"
   },
   {
     "id": "pizzahut-b295",
@@ -122,6 +142,16 @@
     "discounted_price": 8290.0
   },
   {
+    "id": "pizzahut-b363",
+    "title": "Offer 3 - Year End Offers",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/716721d3-68ce-4e7a-8687-739330b24e20.jpg",
+    "deal_type": "Year End Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-gd-to-lp-free-offer"
+  },
+  {
     "id": "pizzahut-b329",
     "title": "Offer 4 - Christmas Bundles",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -130,5 +160,25 @@
     "deal_type": "Christmas Bundles Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-bundle-offer-3-for-grand-dipper"
+  },
+  {
+    "id": "pizzahut-b365",
+    "title": "Offer 4 - Year End Offers",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/d798b5ae-910e-4907-93c0-9310ce0b258c.jpg",
+    "deal_type": "Year End Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-gd-offer"
+  },
+  {
+    "id": "pizzahut-b364",
+    "title": "Offer 5 - Year End Offers",
+    "description": "Pizza Hut Sri Lanka: ...",
+    "category": "Meal Deals",
+    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/1ce8b06d-eecc-4d9e-9f65-622bd4457b27.jpg",
+    "deal_type": "Year End Offers",
+    "valid_until": "Limited Time",
+    "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-gd-to-gd-free-offer"
   }
 ]
