@@ -101,17 +101,6 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/grand-dipper-flex-special-offer"
   },
   {
-    "id": "pizzahut-b387",
-    "title": "Offer 1 - Hut Savers",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/35c23b45-3515-4172-b6f9-0ffc74780ff2.jpg",
-    "deal_type": "Hut Savers",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/hut-savers-2027-offer-01",
-    "discounted_price": 1049.0
-  },
-  {
     "id": "pizzahut-b361",
     "title": "Offer 1 - Year End Offers",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -122,17 +111,6 @@
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-lp-free-offer"
   },
   {
-    "id": "pizzahut-b388",
-    "title": "Offer 2 - Hut Savers",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/35c23b45-3515-4172-b6f9-0ffc74780ff2.jpg",
-    "deal_type": "Hut Savers",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/hut-savers-2027-offer-02",
-    "discounted_price": 1949.0
-  },
-  {
     "id": "pizzahut-b362",
     "title": "Offer 2 - Year End Offers",
     "description": "Pizza Hut Sri Lanka: ...",
@@ -141,17 +119,6 @@
     "deal_type": "Year End Offers",
     "valid_until": "Limited Time",
     "source_url": "https://www.pizzahut.lk/menu/promo/christmas-specials-lp-offer"
-  },
-  {
-    "id": "pizzahut-b389",
-    "title": "Offer 3 - Hut Savers",
-    "description": "Pizza Hut Sri Lanka: ...",
-    "category": "Meal Deals",
-    "image_url": "https://adminsc.pizzahut.lk/images/mainmenu/35c23b45-3515-4172-b6f9-0ffc74780ff2.jpg",
-    "deal_type": "Hut Savers",
-    "valid_until": "Limited Time",
-    "source_url": "https://www.pizzahut.lk/menu/promo/hut-savers-2027-offer-03",
-    "discounted_price": 3799.0
   },
   {
     "id": "pizzahut-b363",
